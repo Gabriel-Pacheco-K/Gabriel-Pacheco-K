@@ -6,6 +6,8 @@ Olá, sou o Gabriel 👋
   <img alt="snake" src="https://raw.githubusercontent.com/Gabriel-Pacheco-K/Gabriel-Pacheco-K/output/github-contribution-grid-snake.svg">
 </picture>
 
+💼 Atualmente trabalhando com **T.I.** em uma empresa de transportes.
+
 Desenvolvedor **back-end** que gosta de resolver problemas com **Java** e **Spring Boot** — do design da API até a modelagem do banco de dados.
 
 Curto entender o "porquê" por trás de cada decisão técnica, não só o "como". Cada projeto abaixo nasceu de uma pergunta que eu quis responder na prática: como estruturar uma autenticação segura? Como modelar um CRUD que aguenta regras de negócio de verdade? Como impedir que duas pessoas reservem o mesmo horário ao mesmo tempo?
