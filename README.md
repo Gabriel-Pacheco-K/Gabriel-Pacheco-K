@@ -1,3 +1,5 @@
+<img src="assets/capa.jpg" alt="Capa do perfil" width="100%" />
+
 Olá, sou o Gabriel 👋
 
 <picture>
